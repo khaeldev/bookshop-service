@@ -1,0 +1,25 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Author {
+  id: Int!
+  name: String!
+  books: [Book]!
+}
+
+type Book {
+  id: Int!
+  title: String!
+  author: Author!
+}
+
+type Query {
+  book(id: Int!): Book
+  books: [Book!]!
+  authors: [Author!]!
+}
+
+type Mutation {
+  createBook(title: String!, authorId: Int!): Book!
+}
